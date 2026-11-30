@@ -1,0 +1,133 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #7b9453 0%, #d5d8ad 100%);
+    color: #2c3e50; 
+    line-height: 1.6;
+    margin: 0;
+    padding: 30px 20px;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #870022; 
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #870022; 
+    font-size: 24px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #7b9453; 
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #870022; 
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+nav {
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #e4efd2;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(143, 5, 21, 0.716); 
+}
+
+nav a {
+    color: #870022; 
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 15px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease; 
+}
+
+nav a:hover {
+    background-color: #8ba85b; 
+    color: #ffffff;
+}
+
+main {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); 
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 4px solid #870022; 
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 4px 15px rgba(119, 17, 29, 0.841); 
+}
+
+ul {
+    list-style-type: none; 
+    padding-left: 0;
+}
+
+li {
+    background-color: #f4f9fb; 
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-left: 4px solid #870022; 
+    border-radius: 0 8px 8px 0;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: translateX(5px); 
+    background-color: #e0f2f7;
+}
+
+img {
+    transition: transform 0.3s ease;
+    max-width: 100%;
+}
+
+.poster-gallery {
+    display: flex;
+    justify-content: center; 
+    gap: 15px; 
+    flex-wrap: wrap; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.poster {
+    width: 150px; 
+    height: 225px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+    border: 3px solid #870022; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.poster:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 15px rgba(21, 21, 21, 0.5);
+}
+
+.poster.zoomed {
+    transform: scale(20); 
+    z-index: 100; 
+    position: relative;
+    box-shadow: 0 10px 30px rgba(111, 10, 10, 0.8);
+}
